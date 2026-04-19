@@ -1,0 +1,31 @@
+Quiero saber como viene todo en git
+
+    git status
+
+Inicializar repositorio:
+
+    git init
+
+Agregar archivos:
+
+    git add .
+    
+Crear una version(commit):
+
+    git commit -m 'comentario del cambio'
+
+ver registro de commits:
+
+    git log
+
+Elegimos la direccion remota de nuestro reppsitorio:
+
+    git remote add origin http://github.com/............./Test_repository.git
+
+Renombramos a la rama maestra a main
+
+    git branch -M main
+
+Enviamos los cambios de nuestra version (commit)
+
+    git push -u origin main
